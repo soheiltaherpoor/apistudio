@@ -1,0 +1,4 @@
+interface:
+  display_name: APIStudio
+  short_description: Design and review versioned API contracts
+  default_prompt: Use $apistudio to design API contracts with consistent resource models, pagination, error handling and compatibility tests. Respond in my language.
